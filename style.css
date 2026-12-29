@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --navy: #073b91;
+  --blue: #0755b7;
+  --ink: #14213a;
+  --muted: #617087;
+  --orange: #f28a00;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Inter, Arial, sans-serif;
+  color: var(--ink);
+  background: radial-gradient(circle at 15% 15%, #eaf2ff 0, transparent 32%),
+              linear-gradient(135deg, #f4f7fc, #e8eef8);
+  display: grid;
+  place-items: center;
+  padding: 28px 16px;
+}
+.page { width: min(100%, 520px); }
+.contact-card {
+  overflow: hidden;
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 24px 70px rgba(12, 42, 91, .16);
+}
+.brand-band {
+  min-height: 205px;
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: linear-gradient(135deg, #062d78, #0646a9 68%, #07357f);
+}
+.brand-band:before, .brand-band:after {
+  content: ""; position: absolute; border: 1px solid rgba(255,255,255,.12);
+  border-radius: 50%; width: 330px; height: 330px;
+}
+.brand-band:before { left: -190px; top: -205px; }
+.brand-band:after { right: -210px; bottom: -260px; width: 430px; height: 430px; }
+.brand-mark { position: relative; z-index: 1; text-align: center; color: white; }
+.brand-swoosh { height: 48px; width: 255px; margin: 0 auto 4px; position: relative; }
+.brand-swoosh span {
+  position: absolute; right: 0; height: 5px; border-radius: 100%;
+  transform: skewX(-35deg); background: #fff;
+}
+.brand-swoosh span:nth-child(1) { width: 170px; top: 7px; right: 30px; }
+.brand-swoosh span:nth-child(2) { width: 220px; top: 20px; right: 8px; background: #f28a00; }
+.brand-swoosh span:nth-child(3) { width: 130px; top: 33px; right: 85px; background: #d9eaff; }
+.brand-name { font-size: 23px; font-weight: 800; font-style: italic; letter-spacing: 1.4px; }
+.brand-tagline { margin-top: 5px; font-size: 13px; font-style: italic; letter-spacing: .8px; color: #e1ebff; }
+.details { padding: 30px clamp(22px, 7vw, 42px) 28px; }
+.eyebrow { color: #6780a8; font-size: 10px; font-weight: 800; letter-spacing: 2px; }
+h1 { margin: 9px 0 2px; color: var(--navy); font-size: clamp(29px, 7vw, 36px); line-height: 1.12; letter-spacing: -.9px; }
+.role { margin: 0; font-size: 17px; color: #26364f; font-weight: 500; }
+.accent-line { width: 64px; height: 4px; border-radius: 4px; margin: 20px 0 21px; background: linear-gradient(90deg, #0872ce, #f28a00); }
+.primary-contact { display: grid; gap: 12px; }
+.contact-row { display: flex; align-items: center; gap: 12px; color: #25334b; text-decoration: none; font-size: 14px; overflow-wrap: anywhere; }
+.contact-row:hover, .company-links a:hover { color: var(--blue); }
+.icon {
+  display: grid; place-items: center; flex: 0 0 34px; height: 34px;
+  border-radius: 50%; background: #eaf2ff; color: var(--blue); font-size: 17px;
+}
+.company { margin-top: 27px; padding-top: 22px; border-top: 1px solid #e7edf5; }
+.company h2 { margin: 0 0 8px; font-size: 15px; line-height: 1.4; color: #17263e; }
+.company p { margin: 0 0 14px; color: #43516a; font-size: 14px; line-height: 1.5; }
+.company-links { display: grid; gap: 9px; }
+.company-links a { color: #46546b; font-size: 12.5px; text-decoration: none; overflow-wrap: anywhere; }
+.mini-icon { color: var(--blue); display: inline-block; width: 22px; font-size: 14px; }
+.save-button {
+  width: 100%; margin-top: 25px; padding: 15px 18px; border: 0; border-radius: 12px;
+  background: linear-gradient(100deg, #06449e, #0869c8); color: #fff;
+  font: inherit; font-weight: 700; font-size: 15px; cursor: pointer;
+  box-shadow: 0 8px 18px rgba(5, 75, 165, .2); transition: transform .15s, box-shadow .15s;
+}
+.save-button:hover { transform: translateY(-1px); box-shadow: 0 11px 22px rgba(5, 75, 165, .25); }
+.save-button span { font-size: 20px; vertical-align: -1px; margin-right: 5px; }
+.hint { margin: 10px 0 0; text-align: center; color: #8793a5; font-size: 10.5px; line-height: 1.5; }
+footer {
+  min-height: 42px; padding: 0 20px; display: flex; align-items: center; justify-content: center;
+  gap: 10px; background: #f7f9fc; color: #8290a5; font-size: 8px; font-weight: 700; letter-spacing: 1.1px;
+}
+footer b { color: var(--orange); }
+.footer-lines { width: 30px; height: 5px; border-top: 2px solid #0872ce; border-bottom: 2px solid #f28a00; transform: skewX(-35deg); }
+.bottom-note { text-align: center; margin: 17px 0 0; color: #7f8da3; font-size: 11px; }
+@media (max-width: 380px) {
+  .details { padding-left: 20px; padding-right: 20px; }
+  .contact-row { font-size: 12.5px; }
+}
